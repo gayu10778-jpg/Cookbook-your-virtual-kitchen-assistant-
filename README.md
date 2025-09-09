@@ -1,1 +1,1 @@
-# Cookbook-your-virtual-kitchen-assistant-
+# fitflex: your personal fitness companion 
